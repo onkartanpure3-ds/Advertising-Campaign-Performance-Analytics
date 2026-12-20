@@ -1,4 +1,4 @@
-# Digital Advertising Campaign Performance Analytics
+# Advertising Campaign Performance Analytics
 
 An end-to-end digital marketing analytics project that transforms **10,000 advertising campaign records across 45 variables** into actionable business insights using **Python, Pandas, PostgreSQL, SQL, Power Query, DAX, and Power BI**.
 
@@ -632,7 +632,3 @@ The analysis combines:
 The overall objective is to demonstrate practical analytics skills while connecting technical analysis with **marketing performance, advertising efficiency, profitability, audience behavior, engagement, creative performance, and platform-level decision-making**.
 
 ---
-
-## Author
-
-**Shreyas Kadam**
